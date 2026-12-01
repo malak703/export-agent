@@ -1,0 +1,77 @@
+[
+  {
+    "file": "BRIDGESTONE  & Firestone FS.pdf",
+    "fields": [
+      "Bridgestone",
+      "PSR1",
+      "16518",
+      "205/55R16",
+      "16",
+      "091V",
+      "T005 R",
+      "PL",
+      "8,030",
+      "6,220"
+    ]
+  },
+  {
+    "file": "LING_LONG CA.pdf",
+    "fields": [
+      "Linglong",
+      "PSR2",
+      "725297203",
+      "215/50R17",
+      "17",
+      "95V",
+      "COMFORT MASTER",
+      "CH",
+      "3,320",
+      "2,690"
+    ]
+  },
+  {
+    "file": "LING_LONG EUA.pdf",
+    "fields": [
+      "Linglong",
+      "PSR2",
+      "725297108",
+      "205/40R17",
+      "17",
+      "84Y",
+      "SPORT MASTER",
+      "EU",
+      "3,950",
+      "3,170"
+    ]
+  },
+  {
+    "file": "LING_LONG THA.pdf",
+    "fields": [
+      "Linglong",
+      "PSR2",
+      "725302663",
+      "205/45R17",
+      "17",
+      "88Y",
+      "SPORT MASTER",
+      "TH",
+      "3,780",
+      "3,020"
+    ]
+  },
+  {
+    "file": "Starmax.pdf",
+    "fields": [
+      "STARMAXX",
+      "PSR1",
+      "53975",
+      "205/55R16",
+      "16",
+      "091V",
+      "ST760",
+      "TURKEY",
+      "5,370",
+      "4,550"
+    ]
+  }
+]

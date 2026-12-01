@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f7fa; color: #17212f; font-family: Arial, Helvetica, sans-serif; }
+a { color: inherit; text-decoration: none; }
+.workspace { background:#153a43; color:white; display:flex; align-items:center; padding:10px clamp(16px,4vw,64px); gap:24px; flex-wrap:wrap }
+.workspace .brand { font-size:20px; font-weight:700; letter-spacing:-.04em }
+.workspace nav { display:flex; gap:4px; overflow:auto; align-items:center }
+.workspace nav a,.workspace .signin { padding:9px 11px; white-space:nowrap; font-size:14px; border-radius:7px }
+.workspace a[aria-current=page],.workspace nav a:hover { background:#d6f0e9; color:#153a43 }
+.workspace .signin { margin-left:auto }
+:focus-visible { outline:3px solid #008474; outline-offset:3px }
+main table thead { background:#edf4f3; font-size:13px }
+main table tbody tr:hover { background:#eff8f6 }
+@media(max-width:760px){.workspace{gap:5px}.workspace nav{order:3;width:100%}.workspace .signin{margin-left:auto}}
+.desk{max-width:1100px;margin:auto;padding:36px 24px}.desk h1{font-size:2.1rem;font-weight:650;letter-spacing:-.035em}.panel{background:white;border:1px solid #d8e2e2;border-radius:14px;padding:24px;margin:20px 0}.desk h2{font-size:1.15rem;font-weight:650;margin:0 0 14px}.fields,.metrics,.downloads{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0}.fields label{min-width:160px;flex:1;display:grid;gap:5px;font-size:.86rem}.fields input,.fields select{border:1px solid #adbfbd;padding:8px;border-radius:6px;background:white}.action{background:#145b59;color:white;display:inline-block;border-radius:7px;padding:10px 16px;margin:5px 0}.metrics>div{padding:16px 20px;border-radius:10px;background:#ecf5f3;min-width:140px}.metrics strong{display:block;font-size:1.9rem}.barrow{display:grid;grid-template-columns:95px 1fr 35px;gap:12px;align-items:center;margin:9px 0}.barrow progress{width:100%;accent-color:#207f78}.desk td,.desk th{padding:8px;text-align:left}.desk table{width:100%}

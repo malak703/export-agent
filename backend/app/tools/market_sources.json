@@ -1,0 +1,410 @@
+[
+  {
+    "market": "AE",
+    "name": "PitStopArabia",
+    "url": "https://www.pitstoparabia.com/en/tyres",
+    "tier": "A"
+  },
+  {
+    "market": "AE",
+    "name": "PitStopArabia – Hankook price list (Arabic)",
+    "url": "https://www.pitstoparabia.com/ar/news/hankook-tyre-latest-price-list-uae",
+    "tier": "C"
+  },
+  {
+    "market": "AE",
+    "name": "Noon UAE",
+    "url": "https://www.noon.com/uae-en/",
+    "tier": "B"
+  },
+  {
+    "market": "AE",
+    "name": "Amazon.ae",
+    "url": "https://www.amazon.ae",
+    "tier": "B"
+  },
+  {
+    "market": "AE",
+    "name": "Dubizzle",
+    "url": "https://dubizzle.com",
+    "tier": "B"
+  },
+  {
+    "market": "AE",
+    "name": "Desertcart UAE",
+    "url": "https://www.desertcart.ae",
+    "tier": "C"
+  },
+  {
+    "market": "AE",
+    "name": "Michelin Middle East – buy online / dealers",
+    "url": "https://middle-east.michelin.com/en/classic/buy-now",
+    "tier": "C"
+  },
+  {
+    "market": "BH",
+    "name": "BahrainTyres.com (Ebrahim K. Kanoo / TYREPLUS)",
+    "url": "https://www.bahraintyres.com",
+    "tier": "A"
+  },
+  {
+    "market": "BH",
+    "name": "Rim & Rubber",
+    "url": "https://rimrubber.bh",
+    "tier": "A"
+  },
+  {
+    "market": "BH",
+    "name": "GCC Tires Bahrain",
+    "url": "https://www.gcctires.com",
+    "tier": "A"
+  },
+  {
+    "market": "BH",
+    "name": "Ubuy Bahrain",
+    "url": "https://www.ubuy.com.bh",
+    "tier": "C"
+  },
+  {
+    "market": "KW",
+    "name": "Tilga Kuwait",
+    "url": "https://www.tilga.com.kw",
+    "tier": "A"
+  },
+  {
+    "market": "KW",
+    "name": "Ubuy Kuwait",
+    "url": "https://www.ubuy.com.kw",
+    "tier": "C"
+  },
+  {
+    "market": "KW",
+    "name": "4Sale Kuwait",
+    "url": "https://www.q84sale.com",
+    "tier": "B"
+  },
+  {
+    "market": "KW",
+    "name": "OpenSooq Kuwait",
+    "url": "https://kw.opensooq.com",
+    "tier": "B"
+  },
+  {
+    "market": "KW",
+    "name": "Michelin ME dealer locator – Kuwait",
+    "url": "https://middle-east.michelin.com/en/auto/dealer-locator/Kuwait City",
+    "tier": "C"
+  },
+  {
+    "market": "QA",
+    "name": "Mzad Qatar",
+    "url": "https://mzadqatar.com",
+    "tier": "B"
+  },
+  {
+    "market": "QA",
+    "name": "Qatar Living – car parts",
+    "url": "https://www.qatarliving.com/en/vehicles/car-parts",
+    "tier": "B"
+  },
+  {
+    "market": "QA",
+    "name": "NBK Tyres / TYREPLUS Qatar (Michelin importer)",
+    "url": "https://middle-east.michelin.com/en/auto/dealer-locator/doha/top-line",
+    "tier": "C"
+  },
+  {
+    "market": "QA",
+    "name": "Ubuy Qatar",
+    "url": "https://www.ubuy.qa",
+    "tier": "C"
+  },
+  {
+    "market": "QA",
+    "name": "OpenSooq Qatar",
+    "url": "https://qa.opensooq.com",
+    "tier": "B"
+  },
+  {
+    "market": "OM",
+    "name": "OpenSooq Oman",
+    "url": "https://om.opensooq.com",
+    "tier": "B"
+  },
+  {
+    "market": "OM",
+    "name": "Ubuy Oman",
+    "url": "https://www.ubuy.om",
+    "tier": "C"
+  },
+  {
+    "market": "OM",
+    "name": "Desertcart Oman",
+    "url": "https://www.desertcart.om",
+    "tier": "C"
+  },
+  {
+    "market": "OM",
+    "name": "Michelin ME (Oman line listed)",
+    "url": "https://middle-east.michelin.com/en/classic/buy-now",
+    "tier": "C"
+  },
+  {
+    "market": "IQ",
+    "name": "OpenSooq Iraq – tyres",
+    "url": "https://iq.opensooq.com/ar/سيارات-ومركبات/اطارات-و-جنطات",
+    "tier": "B"
+  },
+  {
+    "market": "IQ",
+    "name": "Miswag",
+    "url": "https://miswag.com",
+    "tier": "B"
+  },
+  {
+    "market": "IQ",
+    "name": "Ubuy Iraq",
+    "url": "https://www.ubuy.iq",
+    "tier": "C"
+  },
+  {
+    "market": "JO",
+    "name": "OpenSooq Jordan – tyres",
+    "url": "https://jo.opensooq.com/en/cars/tyres",
+    "tier": "B"
+  },
+  {
+    "market": "JO",
+    "name": "Ubuy Jordan",
+    "url": "https://www.ubuy.com.jo",
+    "tier": "C"
+  },
+  {
+    "market": "LB",
+    "name": "Dubizzle Lebanon (ex-OLX)",
+    "url": "https://www.dubizzle.com.lb",
+    "tier": "B"
+  },
+  {
+    "market": "LB",
+    "name": "Ubuy Lebanon",
+    "url": "https://www.ubuy.com.lb",
+    "tier": "C"
+  },
+  {
+    "market": "MA",
+    "name": "Marjane Mall – pneus",
+    "url": "https://www.marjanemall.ma/auto-moto/pieces-auto/pneus-jantes",
+    "tier": "A"
+  },
+  {
+    "market": "MA",
+    "name": "Avito Maroc",
+    "url": "https://www.avito.ma",
+    "tier": "B"
+  },
+  {
+    "market": "MA",
+    "name": "Jumia Maroc",
+    "url": "https://www.jumia.ma",
+    "tier": "B"
+  },
+  {
+    "market": "MA",
+    "name": "AutoActu – price guide by brand",
+    "url": "https://autoactu.ma/2026/01/10/pneus-maroc-marques-recommandees-prix-2025/",
+    "tier": "C"
+  },
+  {
+    "market": "DZ",
+    "name": "Ouedkniss",
+    "url": "https://www.ouedkniss.com",
+    "tier": "B"
+  },
+  {
+    "market": "DZ",
+    "name": "TSA Algérie / ObservAlgérie – tyre market news",
+    "url": "https://www.tsa-algerie.com/lalgerie-va-importer-un-million-de-pneus-dallemagne/",
+    "tier": "C"
+  },
+  {
+    "market": "TN",
+    "name": "SpaceNet Tunisie – pneumatique",
+    "url": "https://spacenet.tn/969-pneumatique",
+    "tier": "A"
+  },
+  {
+    "market": "TN",
+    "name": "Tayara",
+    "url": "https://www.tayara.tn",
+    "tier": "B"
+  },
+  {
+    "market": "LY",
+    "name": "OpenSooq Libya",
+    "url": "https://ly.opensooq.com",
+    "tier": "B"
+  },
+  {
+    "market": "SD",
+    "name": "OpenSooq Sudan",
+    "url": "https://sd.opensooq.com",
+    "tier": "B"
+  },
+  {
+    "market": "NG",
+    "name": "Kara.com.ng – tyres",
+    "url": "https://kara.com.ng/tyres",
+    "tier": "A"
+  },
+  {
+    "market": "NG",
+    "name": "Jumia Nigeria – tyres",
+    "url": "https://www.jumia.com.ng/automobile-tyres/",
+    "tier": "B"
+  },
+  {
+    "market": "NG",
+    "name": "Jiji Nigeria",
+    "url": "https://jiji.ng",
+    "tier": "B"
+  },
+  {
+    "market": "NG",
+    "name": "Konga",
+    "url": "https://www.konga.com",
+    "tier": "B"
+  },
+  {
+    "market": "NG",
+    "name": "Carlots.ng – tyre price lists",
+    "url": "https://motoring.carlots.ng/car-tyres-in-nigeria",
+    "tier": "C"
+  },
+  {
+    "market": "NG",
+    "name": "Nairametrics – popular tyre brands",
+    "url": "https://nairametrics.com/2025/11/23/see-10-most-popular-car-tyre-brands-in-nigeria-as-of-2025/3",
+    "tier": "C"
+  },
+  {
+    "market": "GH",
+    "name": "Jiji Ghana – Hankook",
+    "url": "https://jiji.com.gh/accra-metropolitan/12-tyres/hankook",
+    "tier": "B"
+  },
+  {
+    "market": "GH",
+    "name": "Jumia Ghana",
+    "url": "https://www.jumia.com.gh",
+    "tier": "B"
+  },
+  {
+    "market": "KE",
+    "name": "Jiji Kenya – tyres",
+    "url": "https://jiji.co.ke/12-tyres/yokohama",
+    "tier": "B"
+  },
+  {
+    "market": "KE",
+    "name": "AutoXpress Kenya",
+    "url": "https://auto-xpress.co.ke",
+    "tier": "A"
+  },
+  {
+    "market": "KE",
+    "name": "Tire World eShop",
+    "url": "https://eshop.tireworld.co.ke",
+    "tier": "A"
+  },
+  {
+    "market": "KE",
+    "name": "Jumia Kenya",
+    "url": "https://www.jumia.co.ke",
+    "tier": "B"
+  },
+  {
+    "market": "KE",
+    "name": "Kilimall",
+    "url": "https://www.kilimall.co.ke",
+    "tier": "B"
+  },
+  {
+    "market": "UG",
+    "name": "Jiji Uganda",
+    "url": "https://jiji.ug",
+    "tier": "B"
+  },
+  {
+    "market": "UG",
+    "name": "City Tyres (Mandela Group)",
+    "url": "https://streamlinefeed.co.ke/directory/city-tyres-uganda",
+    "tier": "C"
+  },
+  {
+    "market": "UG",
+    "name": "Priamit Enterprises",
+    "url": "https://directory.africa-business.com/business/565767e00/PRIAMIT-ENTERPRISES-LTD-",
+    "tier": "C"
+  },
+  {
+    "market": "UG",
+    "name": "Tyre Express Uganda",
+    "url": "https://www.storeboard.com/tyreexpressuganda",
+    "tier": "C"
+  },
+  {
+    "market": "ET",
+    "name": "Ubuy Ethiopia",
+    "url": "https://www.ubuy.et",
+    "tier": "C"
+  },
+  {
+    "market": "ET",
+    "name": "Adaliya Import-Export",
+    "url": "https://www.directory.africa-business.com/business/132d6c1592/ADALIYA-IMPORT-EXPORT-AGENCY",
+    "tier": "C"
+  },
+  {
+    "market": "ET",
+    "name": "Kurtu International",
+    "url": "https://www.directory.africa-business.com/business/6d79e02ec4/Kurtu-International-PLC",
+    "tier": "C"
+  },
+  {
+    "market": "ET",
+    "name": "Qefira",
+    "url": "https://www.qefira.com",
+    "tier": "B"
+  },
+  {
+    "market": "ET",
+    "name": "NGO/UN tyre tenders (UNGM, Cordaid)",
+    "url": "https://www.ungm.org/Public/Notice/293761",
+    "tier": "C"
+  },
+  {
+    "market": "CD",
+    "name": "MediaCongo – petites annonces",
+    "url": "https://www.mediacongo.net",
+    "tier": "B"
+  },
+  {
+    "market": "CD",
+    "name": "Jiji / CoinAfrique Congo",
+    "url": "https://cd.coinafrique.com",
+    "tier": "B"
+  },
+  {
+    "market": "CG",
+    "name": "Go Africa Online – tyre sellers (CG)",
+    "url": "https://www.goafricaonline.com/cg/directory/tire-sales",
+    "tier": "C"
+  },
+  {
+    "market": "CG",
+    "name": "CoinAfrique Congo",
+    "url": "https://cg.coinafrique.com",
+    "tier": "B"
+  }
+]

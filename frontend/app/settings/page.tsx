@@ -1,0 +1,22 @@
+"use client";
+import {useEffect,useState,FormEvent} from "react";
+type Country={code:string;name:string;currency:string;active:boolean;config:Record<string,any>};
+type Brand={name:string;is_our_brand:boolean;is_benchmark:boolean};
+const labels:Record<string,string>={discount_pct:"Discount below Hankook (%)",cost_per_kg:"Default cost per kg (USD)",target_usd:"Order average target (USD)",minimum_margin_pct:"Minimum gross margin (%)"};
+const charges:Record<string,string>={freight_container:"Freight per container",tyres_container:"Tyres per container",duty_pct:"Duty (% of CIF)",fees_per_tyre:"Fees per tyre",fitting_fee_per_tyre:"Fitting charge per tyre (market currency)"};
+async function api(path:string,body?:unknown){
+ const r=await fetch("/api/"+path,body?{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}:{cache:"no-store"});
+ const data=await r.json();if(!r.ok)throw Error(typeof data.detail==="string"?data.detail:"Check the form values.");return data;
+}
+export default function Settings(){
+ const [countries,C]=useState<Country[]>([]),[brands,B]=useState<Brand[]>([]),[rules,R]=useState<Record<string,number>>({}),[idx,I]=useState(0),[user,U]=useState(""),[msg,M]=useState("");
+ useEffect(()=>{Promise.all([api("settings/markets"),api("settings/pricing"),api("auth/me")]).then(([m,r,u])=>{C(m.countries);B(m.brands);R(r);U(u.username)}).catch(e=>M(e.message));},[]);
+ const c=countries[idx];
+ function change(p:Partial<Country>){C(countries.map((v,i)=>i===idx?{...v,...p}:v));}
+ async function save(e:FormEvent,path:string,body:unknown){e.preventDefault();try{await api(path,body);M("Changes saved.");}catch(e){M(String(e));}}
+ return <main className="desk"><h1>Settings</h1><p role="status">{msg}</p>
+ <form className="panel" onSubmit={e=>save(e,"settings/pricing",rules)}><h2>Pricing rules</h2><div className="fields">{Object.entries(labels).map(([key,label])=><label key={key}>{label}<input required type="number" step="any" min="0" value={rules[key]??""} onChange={e=>R({...rules,[key]:Number(e.target.value)})}/></label>)}</div><button className="action">Save pricing rules</button></form>
+ {c&&<form className="panel" onSubmit={e=>save(e,"settings/markets",{countries,brands})}><h2>Markets and logistics</h2><div className="fields"><label>Destination<select value={idx} onChange={e=>I(+e.target.value)}>{countries.map((v,i)=><option key={v.code} value={i}>{v.name}</option>)}</select></label><label>Market name<input value={c.name} onChange={e=>change({name:e.target.value})}/></label><label>Include in research<select value={String(c.active)} onChange={e=>change({active:e.target.value==="true"})}><option value="true">Active</option><option value="false">Inactive</option></select></label><label>Logistics currency<input maxLength={3} placeholder="USD" value={c.config.logistics_currency??""} onChange={e=>change({config:{...c.config,logistics_currency:e.target.value.toUpperCase()}})}/></label>{Object.entries(charges).map(([k,l])=><label key={k}>{l}<input type="number" min={k==="tyres_container"?1:0} step="any" value={c.config[k]??""} onChange={e=>change({config:{...c.config,[k]:e.target.value===""?null:Number(e.target.value)}})}/></label>)}</div>
+ <h2>Brands</h2><div className="fields">{brands.map(b=><label key={b.name}>{b.name}<select value={b.is_our_brand?"own":b.is_benchmark?"benchmark":"competitor"} onChange={e=>B(brands.map(v=>({...v,is_our_brand:v.name===b.name?e.target.value==="own":e.target.value==="own"?false:v.is_our_brand,is_benchmark:v.name===b.name?e.target.value==="benchmark":e.target.value==="benchmark"?false:v.is_benchmark})))}><option value="competitor">Competitor</option><option value="benchmark">Benchmark</option><option value="own">Our brand</option></select></label>)}</div><button className="action">Save market settings</button></form>}
+ <form className="panel" onSubmit={async e=>{e.preventDefault();const f=new FormData(e.currentTarget);try{await api("auth/account",{username:user,current_password:f.get("current"),new_password:f.get("next")||null});window.location.replace("/login");}catch(err){M(String(err));}}}><h2>Account</h2><div className="fields"><label>Username<input required value={user} onChange={e=>U(e.target.value)}/></label><label>Current password<input required type="password" name="current" autoComplete="current-password"/></label><label>New password (optional)<input minLength={8} type="password" name="next" autoComplete="new-password"/></label></div><button className="action">Update account and sign in again</button></form></main>;
+}
